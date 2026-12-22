@@ -102,14 +102,6 @@
 </picture>
 </p>
 
-<h2>Contribution snake</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manasbhimani/manasbhimani/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/manasbhimani/manasbhimani/output/snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/manasbhimani/manasbhimani/output/snake.svg" width="100%" />
-</picture>
-
 <hr />
 
 <table width="100%">
